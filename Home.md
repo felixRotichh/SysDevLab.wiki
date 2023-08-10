@@ -1,6 +1,7 @@
 ## Restaurant Recommendation App
 
 The Restaurant recommendation app aims to make it easy for people to check restaurants near them and give different price ranges where one can easily choose on their preference. It is important, especially for those visiting a new location as they can compare different restaurants. Users will be able to search for restaurants, check information about restaurants, give ratings, view ratings, make recommendations, and view recommendations.
+It uses a content-based filtering approach, which recommends restaurants based on users' preferences. 
 
 ### Problem Solution
 
