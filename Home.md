@@ -9,16 +9,17 @@ Restaurant recommendation apps will be of help to tourists as they will be able 
 ### Inscope
 
 The application will be able to do the following:
-Register new users
-Registered users will be able to log in to the app
-Users will be able to view and give recommendations
-Users will be able to view and give ratings of a restaurant
-Users will be able to change their profile
+Register new users,
+Registered users will be able to log in to the app,
+Users will be able to view and give recommendations,
+Users will be able to view and give ratings of a restaurant,
+Users will be able to change their profiles,
+Personalization - Content-based restaurant recommendation systems will be able to provide personalized recommendations based on users' preferences.
 
 ### Risk
 
 Security and confidentiality have been so much publicized and this can make users hesitant to adopt new applications.
-The cost of implementation and marketing the app can be so high.
+The cost of implementing and marketing the app can be so high.
 
 
 
