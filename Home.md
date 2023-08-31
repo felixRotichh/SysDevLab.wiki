@@ -26,7 +26,7 @@ Users will be able to view and give ratings of a restaurant,
 Users will be able to change their profiles,
 Personalization - Content-based restaurant recommendation systems will be able to provide personalized recommendations based on users' preferences.
 
-###** Risk**
+### **Risks**
 
 Data Privacy and Security:
 
